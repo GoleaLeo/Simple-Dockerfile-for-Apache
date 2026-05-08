@@ -5,11 +5,14 @@ I just learning how to use Dockerfile and it's my first Dockerfile. This Dockerf
 1. Clone this repository and make sure Docker is installed on your system.
 (You can search online or ask AI if you don’t know how to install Docker.)
 2. Navigate into the project directory:
-```cd your-repo-name```
+```cd Simple-Dockerfile-for-Apache```
 3. Build the Docker image:
 ```docker build -t <image-name> .```
 4. Run the container
-```docker build -t <image-name> .```
+ <pre> docker run -d \
+--name container_name \
+-p 80:80 \
+image-name </pre>
 5. Verify that the container is running:
 ```docker ps```
 
